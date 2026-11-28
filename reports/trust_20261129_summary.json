@@ -1,0 +1,57 @@
+{
+  "date": "2026-11-29",
+  "category": "trust",
+  "article_count": 138,
+  "source_count": 9,
+  "matched_count": 138,
+  "top_entities": [
+    {
+      "name": "SecurityGeneral",
+      "count": 291
+    },
+    {
+      "name": "Vulnerability",
+      "count": 155
+    },
+    {
+      "name": "Threat",
+      "count": 31
+    },
+    {
+      "name": "DataBreach",
+      "count": 21
+    },
+    {
+      "name": "Malware",
+      "count": 20
+    },
+    {
+      "name": "ConsumerTrust",
+      "count": 19
+    },
+    {
+      "name": "Compliance",
+      "count": 8
+    },
+    {
+      "name": "Privacy",
+      "count": 4
+    },
+    {
+      "name": "CorporateTrust",
+      "count": 4
+    }
+  ],
+  "sources": {
+    "CIRCL CVE Feed": 33,
+    "CIRCL NVD Feed": 22,
+    "Bleeping Computer": 20,
+    "The Verge": 4,
+    "TechCrunch": 9,
+    "The Hacker News": 14,
+    "Schneier on Security": 1,
+    "CIRCL KEV Feed": 30,
+    "Infosecurity Magazine": 5
+  },
+  "generated_at": "2026-11-28T18:41:00.707143+00:00"
+}
