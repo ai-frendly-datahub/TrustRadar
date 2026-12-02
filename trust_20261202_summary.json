@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "category": "trust",
+  "article_count": 128,
+  "source_count": 13,
+  "matched_count": 128,
+  "top_entities": [
+    {
+      "name": "SecurityGeneral",
+      "count": 185
+    },
+    {
+      "name": "Vulnerability",
+      "count": 70
+    },
+    {
+      "name": "DataBreach",
+      "count": 32
+    },
+    {
+      "name": "ConsumerTrust",
+      "count": 23
+    },
+    {
+      "name": "Threat",
+      "count": 17
+    },
+    {
+      "name": "Privacy",
+      "count": 17
+    },
+    {
+      "name": "CorporateTrust",
+      "count": 14
+    },
+    {
+      "name": "Compliance",
+      "count": 11
+    },
+    {
+      "name": "Malware",
+      "count": 9
+    }
+  ],
+  "sources": {
+    "CIRCL CVE Feed": 24,
+    "CIRCL NVD Feed": 9,
+    "The Hacker News": 20,
+    "Security Now": 1,
+    "TechCrunch": 11,
+    "The Verge": 7,
+    "Bleeping Computer": 18,
+    "Infosecurity Magazine": 9,
+    "SANS Internet Storm Center": 2,
+    "Schneier on Security": 2,
+    "Darknet Diaries": 1,
+    "CIRCL KEV Feed": 23,
+    "Troy Hunt - Have I Been Pwned": 1
+  },
+  "generated_at": "2026-12-02T08:28:39.307075+00:00"
+}
