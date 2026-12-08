@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-09",
+  "category": "trust",
+  "article_count": 118,
+  "source_count": 13,
+  "matched_count": 118,
+  "top_entities": [
+    {
+      "name": "SecurityGeneral",
+      "count": 220
+    },
+    {
+      "name": "Vulnerability",
+      "count": 78
+    },
+    {
+      "name": "DataBreach",
+      "count": 26
+    },
+    {
+      "name": "Threat",
+      "count": 24
+    },
+    {
+      "name": "ConsumerTrust",
+      "count": 20
+    },
+    {
+      "name": "Malware",
+      "count": 12
+    },
+    {
+      "name": "Privacy",
+      "count": 10
+    },
+    {
+      "name": "CorporateTrust",
+      "count": 6
+    },
+    {
+      "name": "Compliance",
+      "count": 4
+    }
+  ],
+  "sources": {
+    "CIRCL CVE Feed": 17,
+    "Bleeping Computer": 28,
+    "SANS Internet Storm Center": 2,
+    "The Verge": 4,
+    "TechCrunch": 8,
+    "CIRCL NVD Feed": 14,
+    "The Hacker News": 16,
+    "Infosecurity Magazine": 9,
+    "UK NCSC Blog": 1,
+    "Troy Hunt - Have I Been Pwned": 1,
+    "Securelist - Kaspersky": 1,
+    "Schneier on Security": 1,
+    "CIRCL KEV Feed": 16
+  },
+  "generated_at": "2026-12-08T22:13:26.822460+00:00"
+}
